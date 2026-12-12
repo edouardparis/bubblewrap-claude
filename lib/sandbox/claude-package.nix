@@ -1,5 +1,5 @@
 {pkgs}: let
-  version = "2.1.345";
+  version = "2.1.346";
 
   system = pkgs.stdenv.hostPlatform.system;
   platform =
@@ -11,8 +11,8 @@
     } or (throw "Unsupported system: ${system}");
 
   hashes = {
-    "linux-x64" = "sha256-rnAOjq0MpUYBdxa7B9cIsTZH3mPgy5IY7tFPPsWROdY=";
-    "linux-arm64" = "sha256-FclHs48Ff64koXKgLyNuXQjauDd/LHsVLEGQX1mXWsE=";
+    "linux-x64" = "sha256-t2377RtzdRpUhbuNROoVMlhUkJrIIBCncUO2IQwiDQY=";
+    "linux-arm64" = "sha256-2l5aK4hsXRMizq638YcAf3+0O+1UIOVw2N5/E20vnvs=";
   };
 
   claudeBinary = pkgs.fetchurl {
