@@ -6,7 +6,7 @@
 #   3. Convert to SRI: nix hash convert --hash-algo sha256 --to sri <hex>
 #   4. Update `version` and the hash in `hashes` below.
 {pkgs}: let
-  version = "2.1.258";
+  version = "2.1.353";
 
   system = pkgs.stdenv.hostPlatform.system;
   platform =
@@ -18,7 +18,7 @@
     } or (throw "Unsupported system: ${system}");
 
   hashes = {
-    "linux-x64" = "sha256-cE8TNKxl0+ieHGwddmMpOteGphZq/bcbUHUzffYw+XY=";
+    "linux-x64" = "sha256-bIu/QfaTYuhKtiv8JhzW0ZHejIwAT+TEqTd05MCN85k=";
     "linux-arm64" = "sha256-FIUbUXCxVLAbrKCbupcBcucM3XaLWgEr80e6D1lLStM=";
   };
 
